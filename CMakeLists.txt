@@ -16,6 +16,8 @@ file(GLOB PRCOMPUTE_SOURCES "precompute/*.cpp")
 set(SOURCES
         third/src/glad.c
         main.cpp
+        utils/checkGlCommand.h
+        utils/imageLoader.cpp
         ${CORE_SOURCES}
         ${PASS_SOURCES}
         ${MODEL_SOURCES}
